@@ -118,6 +118,13 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(result["counts"]["different_or_unknown_head"], 1)
         self.assertEqual(result["counts"]["on_current_head"], 0)
 
+    def test_dependency_queue_can_exceed_ten_open_updates(self):
+        pulls = [{"user": {"login": "dependabot[bot]"}, "head": {"sha": f"{i:040x}"}} for i in range(28)]
+        result = collect(Reader(pulls=pulls))["dependabot_prs"]
+        self.assertEqual(result["status"], "ok")
+        self.assertEqual(result["counts"]["sampled"], 28)
+        self.assertEqual(result["counts"]["no_exact_head_run"], 28)
+
     def test_partial_workflow_budget(self):
         result = collect(Reader(workflows=[active(n + 1) for n in range(41)]))["actions"]
         self.assertEqual(result["status"], "partial")

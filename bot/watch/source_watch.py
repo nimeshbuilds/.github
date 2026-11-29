@@ -10,7 +10,7 @@ from pathlib import Path
 from controls import candidate_path, inspect_source
 from inventory import collect_components, manifest_path
 
-MAX_BLOB = 256 * 1024
+MAX_BLOB = 1024 * 1024
 MAX_MANIFEST = 2 * 1024 * 1024
 MAX_TEXT = 24 * 1024 * 1024
 MAX_FILES = 1200

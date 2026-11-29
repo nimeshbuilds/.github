@@ -47,6 +47,13 @@ class SourceAcquisition(unittest.TestCase):
         self.assertEqual([s["rule"] for s in r["signals"]], ["agent.cli-bypass-argument"])
         self.assertNotIn("PRIVATE_TEST_MARKER", json.dumps(r))
 
+    def test_large_first_party_platform_module_is_inspected(self):
+        (self.repo / "platform.py").write_text("# synthetic platform module line\n" * 22000)
+        self.git("add", "platform.py")
+        r = self.inspect(self.commit())
+        self.assertEqual(r["status"], "ok")
+        self.assertEqual(r["counts"]["control_files_inspected"], 2)
+
     def test_oversized_binary_and_file_budget_are_explicit(self):
         (self.repo / "binary.ts").write_bytes(b"\0data")
         (self.repo / "heavy.py").write_text("x" * 200)

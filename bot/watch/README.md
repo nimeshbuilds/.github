@@ -37,7 +37,7 @@ umask 077
 python3 bot/watch/watch.py --private-report "./soc-$(date -u +%Y%m%dT%H%M%SZ).json"
 ```
 
-The GitHub API uses a scoped `GITHUB_TOKEN` when available. Anonymous runs can hit a lower rate limit. Large files, unsupported formats, retrieval errors, feed limits and missing permissions reduce coverage. The reader samples up to 40 active workflows and ten open Dependabot PR heads per repository. It marks potentially truncated alert, PR and advisory pages. Source reads are bounded to 1,200 eligible files and 24 MiB of selected text per repo, with a separate limit for dependency manifests. Source observations apply to the recorded commit.
+The GitHub API uses a scoped `GITHUB_TOKEN` when available. Anonymous runs can hit a lower rate limit. Large files, unsupported formats, retrieval errors, feed limits and missing permissions reduce coverage. The reader samples up to 40 active workflows and 50 open Dependabot PR heads per repository. It marks potentially truncated alert, PR and advisory pages. Source reads are bounded to 1,200 eligible files and 24 MiB of selected text per repo, with limits of 1 MiB per source file and 2 MiB per dependency manifest. Source observations apply to the recorded commit.
 
 ## Handoff from finding to fix
 

@@ -5,7 +5,7 @@ from urllib.parse import quote, urlencode
 
 PAGE = 100
 WORKFLOW_LIMIT = 40
-PR_LIMIT = 10
+PR_LIMIT = 50
 BAD_CONCLUSIONS = {"failure", "timed_out", "action_required", "startup_failure", "stale"}
 PULL_EVENTS = {"pull_request", "pull_request_target", "pull_request_review", "pull_request_review_comment"}
 
