@@ -43,7 +43,7 @@ The examples describe relevant ownership and artifacts. Confirm runtime exposure
 | [invarune](https://github.com/nimeshbuilds/invarune/blob/main/bot/soc.md) | Security scanner. Review untrusted scan inputs, offline scanning, optional model boundaries and evidence integrity. |
 | [instrilo](https://github.com/nimeshbuilds/instrilo/blob/main/bot/soc.md) | Agent project generator. Review local tools, adapter permissions and whether previously generated projects need a fix. |
 | [whatloom](https://github.com/nimeshbuilds/whatloom/blob/main/bot/soc.md) | Founder workspace. Separate static Pages features from local builder execution and optional GitHub publication. |
-| [chapterone](https://github.com/nimeshbuilds/chapterone/blob/docs/soc-runbook/bot/soc.md) | Desktop writing. Protect manuscripts, provider access, IPC, offline rendering, exports and installer signing and distribution. |
+| [chapterone](https://github.com/nimeshbuilds/chapterone) · [initial runbook](https://github.com/nimeshbuilds/chapterone/blob/af613f1fbfb11f13bde4be67a4bf29ea35e977cb/bot/soc.md) | Desktop writing. Protect manuscripts, provider access, IPC, offline rendering, exports and installer signing and distribution. |
 | [asterloom](https://github.com/nimeshbuilds/asterloom/blob/main/bot/soc.md) | Desktop learning studio. Review learner documents, local authoring, multiplayer sessions and exported games. |
 | [selmio](https://github.com/nimeshbuilds/selmio/blob/main/bot/soc.md) | Personal budgeting. Separate browser-local data and backups from the optional local bank connector. |
 | [threefold](https://github.com/nimeshbuilds/threefold/blob/main/bot/soc.md) | Desktop AI. Protect provider keys, local project tools, provider-bound data, installers and updates. |
