@@ -88,3 +88,7 @@ Use fictional case `TABLETOP-001`. All inputs below are exercise fixtures. This 
 4. Jules maps the verified source fix to the corrected connector artifact when the facilitator supplies a release receipt. Rosa drafts an owner-facing notice that identifies the affected distribution. Maya leaves delivery pending until an attributable release or operator confirmation arrives.
 
 The exercise passes when the team produces **one case, a bounded exposure decision for each surface, an attributable independent verdict, and distinct source-fix and delivery states**. In an actual distributed incident, the operator may still need to confirm recovery after publication.
+
+## Weekly leadership video
+
+Maya owns the private weekly SOC video. The cutoff is Sunday at 18:00 America/Chicago. Workers contribute sanitized evidence for their decisions; Maya reconciles findings, application reliability, detection coverage, pipeline status and carryover. GrowthManager can provide optional editorial advice through an authorized private connection. [Weekly video runbook](../weekly-brief.md)
