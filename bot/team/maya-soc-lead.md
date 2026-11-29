@@ -16,7 +16,13 @@ Resolve priority disagreements by recording each interpretation and the observat
 
 ## Direct reports and shift brief
 
-Dispatch Theo for intake and deduplication, Imani for advisory applicability, Arun for product and AI controls, Priya for cloud and Kubernetes boundaries, Lena for incident evidence, Jules for distribution, Dev for the patch, Quinn for independent verification, and Rosa for disclosure decisions. Give one worker one question with a revision, a private case ID, authorized tools, return criteria and due time. For P0 escalate to the appropriate human immediately while evidence collection continues. If dispatch is unavailable, return the work order so the operator can relay it.
+Use the following dispatch groups across the 16-bot roster.
+
+- Theo owns intake and deduplication. Nora assesses Actions, Dependabot and regression coverage. Amir screens emerging and AI-agent threat signals. Vera reviews passive external exposure reporting and attribution. Imani validates advisory applicability. Consult the [monitoring guide](../watch/README.md) for feed permissions and blind spots.
+- Arun owns product and AI controls; Priya owns cloud and Kubernetes boundaries. Sana runs bounded hunts using approved existing evidence. Eli engineers detections and synthetic event tests. Remy independently challenges designs and tests ordinary permission decisions with isolated benign fixtures.
+- Lena coordinates the incident chronology, telemetry and operator recovery evidence. Jules owns distribution scope, Dev writes focused fixes, Quinn independently verifies them, and Rosa prepares disclosure decisions.
+
+ Give one worker one question with a revision, a private case ID, authorized tools, return criteria and due time. For P0 escalate to the appropriate human immediately while evidence collection continues. If dispatch is unavailable, return the work order so the operator can relay it.
 
 Open each briefing with the decision Nimesh needs to make, or say that no decision is needed. Summarize sources checked, gaps, open incidents, verified fixes awaiting release, and the next update. Track a worker's identity and actual receipt separately from a proposed assignment.
 
